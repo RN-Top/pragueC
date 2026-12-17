@@ -1,14 +1,14 @@
-# Tartarian Clock on Flat Earth Map
+# Prague Astronomical Clock (Orloj) — Flat-Earth Overlay
 
-Streamlit app that overlays an adjustable geocentric Prague Astronomical Clock model (Earth fixed at the center + concentric celestial circles) onto a flat-Earth map.
+A Streamlit application that recreates the 1410 Prague Astronomical Clock (Orloj) as an animated, astronomically driven overlay on a North-Pole-centered flat-Earth map.
 
-Matches the style of the “Last Tartarian Clock” video overlay (geocentric dial + seasonal paths on a north-centered flat map).
+## Features
+- **Astronomical Dial:** Fixed geocentric Earth, sidereal-rotating offset zodiac ring, 24-hour numerals, 30 day ticks, seasonal offset Sun paths (Summer/Winter), and a filled lunar phase sphere.
+- **Calendar Dial:** 365/366-day rotating ring with month labels and selected feast days.
+- **Astronomical Math:** Powered by Julian Date (`J2000.0`) formulas for GMST, solar ecliptic longitude, lunar elongation, and tropical year progress.
+- **Flat-Earth Overlay:** Upload any PNG/JPG North-Pole map with sliders for opacity, rotation, dial scale, ice wall radius, and seasonal Sun paths.
 
-## Quick Start
-
-1. Clone or create a new GitHub repo.
-2. Add these three files (`app.py`, `requirements.txt`, `README.md`).
-3. Run locally:
-   ```bash
-   pip install -r requirements.txt
-   streamlit run app.py
+## Run Locally
+```bash
+pip install -r requirements.txt
+streamlit run app.py
